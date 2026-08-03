@@ -1,0 +1,1 @@
+{"class":"org.apache.spark.ml.feature.VectorAssembler","timestamp":1784006790994,"sparkVersion":"3.5.1","uid":"VectorAssembler_08e9c602c623","paramMap":{"inputCols":["route_index","current_stop_sequence","scheduled_seconds"],"outputCol":"features"},"defaultParamMap":{"handleInvalid":"error","outputCol":"VectorAssembler_08e9c602c623__output"}}

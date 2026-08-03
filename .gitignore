@@ -1,0 +1,17 @@
+.env
+venv/
+__pycache__/
+*.pyc
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+models/*.model
+.ipynb_checkpoints/
+spark-warehouse/
+*.log
+
+# API keys / secrets - extra safety net
+*api_key*
+secrets.py
+config_secret.py

@@ -1,0 +1,23 @@
+# SparkSession configuration, documented here so it can be cited directly
+# in the "System Design and Implementation" section of the report.
+
+app_name: "bus-delay-prediction"
+
+# Local mode uses all available cores. Change to a cluster master URL
+# (e.g. "spark://host:7077") if you move this to a real cluster.
+master: "local[*]"
+
+driver_memory: "4g"          # lower to 2g if running on a laptop with <8GB RAM
+executor_memory: "4g"
+
+# Big Data Scale Requirement: brief mandates >= 4 partitions.
+# This default gives headroom above the minimum for parallelism.
+default_shuffle_partitions: 8
+
+# Enables caching of intermediate DataFrames reused across stages
+# (e.g. the cleaned static timetable, reused for every RT batch join).
+cache_intermediate_results: true
+
+# Broadcast join threshold: static timetable data is small enough to
+# broadcast when joining against the much larger RT position stream.
+broadcast_join_threshold_mb: 50
