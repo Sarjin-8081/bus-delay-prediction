@@ -6,6 +6,8 @@ data/raw/*
 data/processed/*
 !data/raw/.gitkeep
 !data/processed/.gitkeep
+!data/processed/delay_dataset/
+!data/processed/delay_dataset/*
 models/*.model
 .ipynb_checkpoints/
 spark-warehouse/
